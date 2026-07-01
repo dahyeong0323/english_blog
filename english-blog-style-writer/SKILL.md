@@ -20,13 +20,24 @@ Before generating or revising, read:
 - `data/korean_corpus_25_posts.md`
 - `data/korean_style_analysis_report.md`
 - `data/english_adaptation_research_report.md`
+- `data/post_by_post_translation_notes.md`
+- `data/english_structure_translation_25_posts.md`
+- `data/english_adapted_corpus_25_posts.md`
 - `data/english_translation_style_guide.md`
 - `data/bilingual_phrase_map.md`
 - `data/title_translation_system.md`
 - `data/narrator_adjustment_rules.md`
 - `checklists/english_style_match_checklist.md`
 
-Read examples only when they match the user's task or topic. Use only bundled sources and the user's raw material. Do not browse. Do not use external examples. Do not invent facts, people, scenes, claims, links, citations, or authority.
+Read examples only when they match the user's task or topic. For longform generation, prefer the full-length gold examples over short gold examples when deciding rhythm and section length.
+
+If the output becomes too short, too clean, or too polished, check it against:
+
+- `examples/full_gold_example_01_org_game.md`
+- `examples/full_gold_example_02_independence_business.md`
+- `examples/full_gold_example_03_work_driving.md`
+
+Use only bundled sources and the user's raw material. Do not browse. Do not use external examples. Do not invent facts, people, scenes, claims, links, citations, or authority.
 
 ## Default Output Mode
 
@@ -70,6 +81,8 @@ Title
 9. Quiet ending
 
 Use numbered sections when appropriate. Do not force numbers for short reflective material, but preserve them for LinkedIn/blog longform because the Korean corpus relies on numbered thinking.
+
+Do not collapse a Korean-style numbered essay into a short polished English summary unless the user explicitly asks for a short version.
 
 ## Style Rules
 

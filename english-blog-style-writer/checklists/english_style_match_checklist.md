@@ -34,6 +34,14 @@ Silently check every generated or revised post against this list before output.
 - No excessive line breaks.
 - No startup newsletter rhythm.
 
+## Length and Corpus Rhythm
+
+- Does not collapse a long Korean-style essay into a short polished summary.
+- Preserves numbered longform rhythm when the topic has enough material.
+- Uses full-length gold examples as rhythm anchors.
+- Avoids making every section too compressed.
+- Allows slight repetition when it preserves the Korean corpus texture.
+
 ## Narrator
 
 - Uses student-observer voice by default.
