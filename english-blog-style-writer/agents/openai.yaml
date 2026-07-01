@@ -1,0 +1,4 @@
+interface:
+  display_name: "English Blog Style Writer"
+  short_description: "English adaptation of owned Korean blog corpus style"
+  default_prompt: "Use $english-blog-style-writer to turn my raw notes or Korean posts into English essays that preserve my Korean corpus thinking style."
